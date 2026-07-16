@@ -1,0 +1,133 @@
+{
+  "batchInfo": {
+    "batchNumber": 4,
+    "version": "3.0 Conversational Master",
+    "scaleTargetVocab": 30000,
+    "scaleTargetNvv": 7500,
+    "scaleTargetVerbPrep": 2000,
+    "scaleTargetConversational": 1500
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "word": "Entscheidung",
+      "article": "die",
+      "plural": "Entscheidungen",
+      "partOfSpeech": "noun",
+      "cefrLevel": "B1",
+      "frequencyRank": 420,
+      "topicTag": "General / Business",
+      "translationEn": "decision",
+      "translationFr": "décision",
+      "exampleDe": "Ich muss heute eine wichtige Entscheidung treffen.",
+      "exampleEn": "I have to make an important decision today.",
+      "exampleFr": "Je dois prendre une décision importante aujourd'hui."
+    }
+  ],
+  "nvv": [
+    {
+      "id": "nvv1",
+      "noun": "Entscheidung",
+      "verb": "treffen",
+      "fullExpression": "eine Entscheidung treffen",
+      "prepCase": "Akkusativ",
+      "cefrLevel": "B1",
+      "translationEn": "to make a decision",
+      "translationFr": "prendre une décision",
+      "clozeSentenceDe": "Der Vorstand muss heute eine wichtige ___ treffen.",
+      "clozeTargetWord": "Entscheidung",
+      "exampleDe": "Wir müssen bis morgen eine endgültige Entscheidung treffen."
+    }
+  ],
+  "verbenMitPraepositionen": [
+    {
+      "id": "vp1",
+      "verb": "sich freuen",
+      "preposition": "auf",
+      "case": "Akkusativ",
+      "fullPhrase": "sich freuen auf + Akkusativ",
+      "isReflexive": true,
+      "cefrLevel": "B1",
+      "topicTag": "Emotions",
+      "translationEn": "to look forward to",
+      "translationFr": "se réjouir de (à venir)",
+      "clozeSentenceDe": "Wir freuen uns schon riesig ___ den Urlaub.",
+      "clozeTargetWord": "auf",
+      "exampleDe": "Die Kinder freuen sich auf die Ferien."
+    }
+  ],
+  "conversationalSpoken": [
+    {
+      "id": "cs1",
+      "phrase": "halt / eben",
+      "category": "Modalpartikeln",
+      "register": "Colloquial Spoken",
+      "cefrLevel": "B1",
+      "translationEn": "just / simply / that's how it is (inevitability)",
+      "translationFr": "tout simplement / c'est comme ça",
+      "spokenExampleDe": "Das ist halt so, da kann man nichts machen.",
+      "spokenExampleEn": "It's just the way it is, nothing you can do.",
+      "spokenExampleFr": "C'est comme ça, on n'y peut rien."
+    },
+    {
+      "id": "cs2",
+      "phrase": "Bock haben auf + Akk",
+      "category": "Conversational Idiom",
+      "register": "Colloquial Spoken",
+      "cefrLevel": "B1",
+      "translationEn": "to feel like / be in the mood for",
+      "translationFr": "avoir envie de",
+      "spokenExampleDe": "Hast du Bock auf Pizza heute Abend?",
+      "spokenExampleEn": "Do you feel like pizza tonight?",
+      "spokenExampleFr": "Tu as envie d'une pizza ce soir?"
+    },
+    {
+      "id": "cs3",
+      "phrase": "Mach dir keinen Kopf!",
+      "category": "Conversational Reaction",
+      "register": "Daily Conversational",
+      "cefrLevel": "B1",
+      "translationEn": "Don't worry / don't stress about it!",
+      "translationFr": "Ne te prends pas la tête!",
+      "spokenExampleDe": "Mach dir keinen Kopf, alles wird klappen.",
+      "spokenExampleEn": "Don't stress about it, everything will turn out fine.",
+      "spokenExampleFr": "Ne te prends pas la tête, tout va bien se passer."
+    },
+    {
+      "id": "cs4",
+      "phrase": "ehrlich gesagt",
+      "category": "Spoken Transition",
+      "register": "Standard Spoken",
+      "cefrLevel": "B2",
+      "translationEn": "to be honest / honestly speaking",
+      "translationFr": "honnêtement / à vrai dire",
+      "spokenExampleDe": "Ehrlich gesagt habe ich darauf gar keine Lust.",
+      "spokenExampleEn": "Honestly speaking, I really don't feel like doing that.",
+      "spokenExampleFr": "Honnêtement, je n'en ai vraiment pas envie."
+    },
+    {
+      "id": "cs5",
+      "phrase": "im Grunde genommen",
+      "category": "Spoken Connector",
+      "register": "Standard / Formal Spoken",
+      "cefrLevel": "C1",
+      "translationEn": "basically / essentially / fundamentally",
+      "translationFr": "en fin de compte / au fond",
+      "spokenExampleDe": "Im Grunde genommen haben beide Seiten recht.",
+      "spokenExampleEn": "Basically, both sides are right.",
+      "spokenExampleFr": "Au fond, les deux parties ont raison."
+    },
+    {
+      "id": "cs6",
+      "phrase": "Das gibt's doch gar nicht!",
+      "category": "Conversational Reaction",
+      "register": "Spoken Expression",
+      "cefrLevel": "B2",
+      "translationEn": "Unbelievable! / No way!",
+      "translationFr": "C'est pas croyable! / Pas possible!",
+      "spokenExampleDe": "Das gibt's doch gar nicht, der Zug ist schon wieder zu spät!",
+      "spokenExampleEn": "Unbelievable, the train is late once again!",
+      "spokenExampleFr": "Pas possible, le train est encore en retard!"
+    }
+  ]
+}
